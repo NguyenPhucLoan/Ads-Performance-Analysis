@@ -1,7 +1,7 @@
-# Advertising Performance Analysis — MAZ Data Challenge 2
+# Advertising Performance Analysis
 
 ## Overview
-A Power BI dashboard analyzing advertising campaign performance across 20 companies, 4 social media channels, and multiple audience segments. Built as part of MAZ Data Challenge 2, this project explores what drives ROI, conversion rate, and profitability across different campaign configurations.
+A Power BI dashboard analyzing advertising campaign performance across 20 companies, 4 social media channels, and multiple audience segments. This project explores what drives ROI, conversion rate, and profitability across different campaign configurations.
 
 ---
 
